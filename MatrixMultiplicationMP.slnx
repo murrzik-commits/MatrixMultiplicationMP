@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MatrixMultiplicationMP/MatrixMultiplicationMP.vcxproj" Id="2208e6f3-4305-451e-8cec-af2d43949db1" />
+</Solution>
